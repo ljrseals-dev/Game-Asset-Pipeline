@@ -1,0 +1,10 @@
+name: pyoccenv
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pythonocc-core=8.0.1.2
+  - numpy
+  - pytest
+  # If 8.0.1.2 is unavailable on your platform, relax to:
+  # - pythonocc-core>=7.8
